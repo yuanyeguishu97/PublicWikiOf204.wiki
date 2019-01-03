@@ -1,3 +1,5 @@
+# tutor
+[Liu min](http://eeit.hnu.edu.cn/info/1291/5218.htm)
 # Doctor：
 chen weixun
 
