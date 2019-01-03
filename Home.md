@@ -21,8 +21,8 @@ Welcome to the PublicWikiOf204 wiki!
 > 2. 论文名 ：A Multiscale Ray-Shooting Model for Termination Detection of Tree-Like Structures in Biomedical Images 
 > 3. 作者：Min Liu, Weixun Chen, Chao Wang and Hanchuan Peng
 > 4. 代码作者：Chao Wang
-> 5. github：[https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/Chao_Wang/T erminations](https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/Chao_Wang/T erminations)
-> 6. 主要内暂无
+> 5. github：[https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/Chao_Wang/Terminations](https://github.com/Vaa3D/vaa3d_tools/tree/master/hackathon/Chao_Wang/Terminations)
+> 6. 主要内容：暂无
 
 ***
 
