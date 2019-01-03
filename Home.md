@@ -16,7 +16,7 @@ Welcome to the PublicWikiOf204 wiki!
 6. 主要内容：
 
 大型项目
-> ## Termination Detectio
+> ## Termination Detection
 > 1. 期刊：TMI
 > 2. 论文名 ：A Multiscale Ray-Shooting Model for Termination Detection of Tree-Like Structures in Biomedical Images 
 > 3. 作者：Min Liu, Weixun Chen, Chao Wang and Hanchuan Peng
